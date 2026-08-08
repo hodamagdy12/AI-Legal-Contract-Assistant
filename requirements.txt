@@ -1,0 +1,8 @@
+streamlit
+langchain-groq
+langgraph
+pypdf
+numpy
+faiss-cpu
+sentence-transformers
+groq
